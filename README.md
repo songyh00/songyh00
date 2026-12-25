@@ -1,83 +1,55 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome!&fontSize=50)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Yu%20Hyeon%20Song&fontSize=44)
 
-# Hi, I'm **Yuhyeon Song**
-Undergraduate Computer Science student focused on **AI systems** and **Backend Engineering**
+# Hi, I'm **Yu Hyeon Song**
+Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI**, **On-Device Computer Vision**, and **Autonomous Robotics**
+
+[Portfolio (`al-folio`)](https://songyh00.github.io/) · [GitHub](https://github.com/songyh00) · [Blog](https://songyh00.tistory.com/)
 
 ---
 
 ## About Me
-- Building data-driven systems that solve practical problems
-- Developing backend services with **Spring Boot** and **Java**
-- Studying foundations of **Machine Learning**, **Linear Algebra**, and **Optimization**
-- Currently strengthening theoretical and practical foundations for graduate studies in AI
+- Computer Engineering undergraduate researcher in the **Physical AI Lab** at **Sungkyul University (SKU)**, preparing for **M.S. admission (March 2028)** and robotics/mobility AI engineering roles.
+- Working across **Python**, **C++**, **PyTorch**, **ROS 2**, **CUDA**, **TensorRT**, and **ONNX Runtime** on **NVIDIA Jetson Orin Nano 8GB**, desktop workstations, and Linux.
+- Expanding UAV perception experience toward **Active Vision (re-observation under occlusion)**, **3D Vision / LiDAR-RGB-D SLAM**, and **Embodied AI**.
 
 ---
 
-## Research Interests
-- Recommendation Systems
-- Data Engineering for Machine Learning
-- Optimization & Applied Machine Learning
-- Scalable Backend Architecture
+## Featured Research & Project
+
+### Risk-Priority Selective Pose Estimation for On-Device Patrol UAVs
+- Co-first-authored research work (KRoC 2027, under review) as part of a collaborative lab team.
+- Built and benchmarked an onboard perception pipeline (`YOLO26n` → `TrackTrack` with GMC → `BPM` → `RPS` → `RTMPose-s` / `ST-GCN++`) on **NVIDIA Jetson Orin Nano 8GB**.
+- Reduced pose calls by **73.6%**, raised 39-person scene throughput from **2.07 to 4.21 FPS**, and maintained comparable recall (**71.3% → 70.5%**).
+- Integrated with **QUAD Q650-V1**, **Pixhawk 6X (PX4)**, **Intel RealSense D455**, and **Livox MID-360** with outdoor flight validation.
 
 ---
 
-## Featured Project
-
-### Optimal Location Recommendation System (Meeta AI)
-- Designed synthetic dataset pipeline (30K rooms, 120K users)
-- Implemented preference-weight modeling and feature scaling
-- Built recommendation architecture using PyTorch
-- Structured end-to-end ML pipeline for training and evaluation
+## Other Projects
+- **Meeta:** Synthetic dataset pipeline (30K rooms, 120K users), preference-weight modeling, and PyTorch training/evaluation pipeline.
+- **WeatherFit:** Spring Boot web app integrating KMA Weather API and Kakao Map API — [Repository](https://github.com/songyh00/WeatherFit)
+- **CompassAI:** AI tool aggregation, search/filtering, and review workflow platform — [Repository](https://github.com/songyh00/CompassAI)
 
 ---
 
-## Projects
+## Tech Stack
 
-### WeatherFit - Weather-based Outfit Recommendation Web App
-- Backend development using Spring Boot
-- Integrated **KMA Weather API** and **Kakao Map API**
-- Implemented outfit recommendation logic based on user gender, weather, and temperature
-
-🔗 [View Repository](https://github.com/songyh00/WeatherFit)
-
-### CompassAI - AI Tool Aggregation Platform
-- Designed backend/frontend architecture and implemented core features
-- Built search, filtering, and categorization system for AI tools
-- Implemented developer submission and admin review workflow
-
-🔗 [View Repository](https://github.com/songyh00/CompassAI)
-
----
-
-## Tech Stack(Currently Studying)
-
-### Backend & Languages
+### Robotics, Vision & AI
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-<br>
-### AI & Data
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-<br>
-### Tools
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/CUDA%20%2F%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
+
+### Backend & Tooling
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=flat-square&logo=intellijidea&logoColor=white)
-
----
-
-## Learning Focus
-- Strengthening foundations in Algorithms and Data Structures
-- Improving ML model evaluation and experimental design
-- Designing scalable backend systems
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ## Connect
+[![Portfolio](https://img.shields.io/badge/Website-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://songyh00.github.io/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:songyhyh00@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/yh_s00/)
-[![Blog](https://img.shields.io/badge/Blog-000000?style=flat-square&logo=rss&logoColor=white)](https://songyh00.tistory.com/)
-
