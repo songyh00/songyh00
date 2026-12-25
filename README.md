@@ -8,7 +8,7 @@ Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI
 ---
 
 ## About Me
-- Computer Engineering undergraduate researcher in the **Physical AI Lab** at **Sungkyul University (SKU)**, preparing for **M.S. admission (March 2028)** and robotics/mobility AI engineering roles.
+- Computer Engineering undergraduate researcher in the **Physical AI Lab** at **SKU**, preparing for **M.S. admission (March 2028)** and robotics/mobility AI engineering roles.
 - Working across **Python**, **C++**, **PyTorch**, **ROS 2**, **CUDA**, **TensorRT**, and **ONNX Runtime** on **NVIDIA Jetson Orin Nano 8GB**, desktop workstations, and Linux.
 - Expanding UAV perception experience toward **Active Vision (re-observation under occlusion)**, **3D Vision / LiDAR-RGB-D SLAM**, and **Embodied AI**.
 
