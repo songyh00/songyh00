@@ -3,7 +3,7 @@
 # Hi, I'm **Yu Hyeon Song**
 Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI**, **On-Device Computer Vision**, and **Autonomous Robotics**
 
-[Portfolio (`al-folio`)](https://songyh00.github.io/)
+[Portfolio](https://songyh00.github.io/)
 
 ---
 
