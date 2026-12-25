@@ -9,19 +9,17 @@ Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI
 
 ## About Me
 - Computer Engineering undergraduate researcher in the **Physical AI Lab** at **SKU**, preparing for **M.S. admission (March 2028)** and robotics/mobility AI engineering roles.
-- Working across **Python**, **C++**, **PyTorch**, **ROS 2**, **CUDA**, **TensorRT**, and **ONNX Runtime** on **NVIDIA Jetson Orin Nano 8GB**, desktop workstations, and Linux.
-- Expanding UAV perception experience toward **Active Vision (re-observation under occlusion)**, **3D Vision / LiDAR-RGB-D SLAM**, and **Embodied AI**.
+- Focus: on-device real-time computer vision, UAV perception, active vision, and 3D vision/SLAM.
 
 ---
 
 ## Featured Research & Project
 
-### Risk-Priority Selective Pose Estimation for On-Device Patrol UAVs
-- Co-first-authored research work (KRoC 2027, under review) as part of a collaborative lab team.
-- Built and benchmarked an onboard perception pipeline (`YOLO26n` → `TrackTrack` with GMC → `BPM` → `RPS` → `RTMPose-s` / `ST-GCN++`) on **NVIDIA Jetson Orin Nano 8GB**.
-- Reduced pose calls by **73.6%**, raised 39-person scene throughput from **2.07 to 4.21 FPS**, and maintained comparable recall (**71.3% → 70.5%**).
-- Integrated with **QUAD Q650-V1**, **Pixhawk 6X (PX4)**, **Intel RealSense D455**, and **Livox MID-360** with outdoor flight validation.
-
+## Featured Research
+**Lying Persons First: Risk-Priority Selective Pose Estimation for Patrol Drone Videos** *(KRoC 2027, under review — co-first author)*
+- **My role:** Person detection (`YOLO26n`), tracking (`TrackTrack` with Shared-GMC: ID switches 974 → 77, latency 133.89 → 45.56 ms), 2D pose (`RTMPose-s`), module integration, **NVIDIA Jetson Orin Nano 8GB** deployment, multi-source dataset (VisDrone, NOMAD, Okutama: AP50 39.0% → 83.5%, IDF1 53.8 → 79.5 on 1,800 frames), and flight-test planning support.
+- **Team result:** Risk-priority scheduling cut pose calls by **73.6%**, raised 39-person throughput **2.07 → 4.21 FPS** (recall 71.3% → 70.5%), halved false lying detections (84 → 42), and validated **QUAD Q650-V1** + **Pixhawk 6X (PX4 Offboard)** flights with **RealSense D455** and **Livox MID-360**.
+- 
 ---
 
 ## Other Projects
