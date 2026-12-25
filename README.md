@@ -47,5 +47,4 @@ Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI
 ---
 
 ## Connect
-[![Portfolio](https://img.shields.io/badge/Website-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://songyh00.github.io/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:songyhyh00@gmail.com)
