@@ -13,8 +13,6 @@ Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI
 
 ---
 
-## Featured Research & Project
-
 ## Featured Research
 **Lying Persons First: Risk-Priority Selective Pose Estimation for Patrol Drone Videos** *(KRoC 2027, under review — co-first author)*
 - **My role:** Person detection (`YOLO26n`), tracking (`TrackTrack` with Shared-GMC: ID switches 974 → 77, latency 133.89 → 45.56 ms), 2D pose (`RTMPose-s`), module integration, **NVIDIA Jetson Orin Nano 8GB** deployment, multi-source dataset (VisDrone, NOMAD, Okutama: AP50 39.0% → 83.5%, IDF1 53.8 → 79.5 on 1,800 frames), and flight-test planning support.
