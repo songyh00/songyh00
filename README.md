@@ -21,10 +21,10 @@ Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI
 ---
 
 ## Other Projects
-- **PM2.5 Forecasting:** Next-day daily mean PM2.5 prediction (Seoul Jung-gu, 2015–2024) comparing 6 models (Persistence, LR, RF, MLP, RNN, LSTM) with E1–E7 dataset ablations and block bootstrap analysis; contributed dataset pipeline, LR, and RF — [Repository](https://github.com/songyh00/pm25-forecasting)[cite: 4]
+- **[PM2.5 Forecasting]https://github.com/songyh00/pm25-forecasting):** Next-day daily mean PM2.5 prediction (Seoul Jung-gu, 2015–2024) comparing 6 models (Persistence, LR, RF, MLP, RNN, LSTM) with E1–E7 dataset ablations and block bootstrap analysis; contributed dataset pipeline, LR, and RF
 - **Meeta:** Synthetic dataset pipeline (30K rooms, 120K users), preference-weight modeling, and PyTorch training/evaluation pipeline.
-- **WeatherFit:** Spring Boot web app integrating KMA Weather API and Kakao Map API — [Repository](https://github.com/songyh00/WeatherFit)
-- **CompassAI:** AI tool aggregation, search/filtering, and review workflow platform — [Repository](https://github.com/songyh00/CompassAI)
+- **[WeatherFit](https://github.com/songyh00/WeatherFit):** Spring Boot web app integrating KMA Weather API and Kakao Map API
+- **[CompassAI](https://github.com/songyh00/CompassAI):** AI tool aggregation, search/filtering, and review workflow platform
 
 ---
 
