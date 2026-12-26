@@ -15,7 +15,7 @@ Undergraduate Researcher at **Physical AI Lab, SKU** · Focused on **Physical AI
 
 ## Publications
 - **Lying Persons First: Risk-Priority Selective Pose Estimation for Patrol Drone Videos**  
-  Sang Woo Youn\*, **Yu Hyeon Song\***, Seong Uk Kim\*, Hyun Seong Kang\*, Kyoung Ok Yang† (*\*Co-first authors*)  
+  Sang Woo Youn\*, **Yu Hyeon Song\***, Seong Uk Kim\*, Hyun Seong Kang\*, Kyoung Ok Yang† (*\*Co-first authors, †Corresponding author*)  
   *KRoC 2027 (Under Review)*
   - **My role:** Person detection (`YOLO26n`), tracking (`TrackTrack` with Shared-GMC: ID switches 974 → 77, latency 133.89 → 45.56 ms), 2D pose (`RTMPose-s`), module integration, **NVIDIA Jetson Orin Nano 8GB** deployment, multi-source dataset (VisDrone, NOMAD, Okutama: AP50 39.0% → 83.5%, IDF1 53.8 → 79.5 on 1,800 frames), and flight-test planning support.
   - **Team result:** Risk-priority scheduling cut pose calls by **73.6%**, raised 39-person throughput **2.07 → 4.21 FPS** (recall 71.3% → 70.5%), halved false lying detections (84 → 42), and validated **PX4 Offboard** autonomous flight scenarios.
